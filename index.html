@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Civic Leadership Hub | IWD Flyer Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="card hero">
+      <div class="logos">
+        <img src="nigeria logo.jpeg" alt="Nigeria logo" class="logo">
+        <img src="civic-hub-logo.jpeg" alt="Civic Leadership Hub logo" class="logo">
+      </div>
+      <p class="tag">The Civic Leadership Hub</p>
+      <h1>International Women's Day Flyer Generator</h1>
+      <p class="sub">
+        Upload your photo and download your personalized celebration flyer instantly.
+      </p>
+    </section>
+
+    <section class="card generator">
+      <h2>Create Your Flyer</h2>
+      <p class="hint">Template stays hidden. Your final downloaded image already includes the full flyer design.</p>
+
+      <div class="uploader" id="dropArea">
+        <input type="file" id="upload" accept="image/*">
+        <label for="upload" class="upload-btn">Choose Photo</label>
+        <p id="fileName" class="file-name">No image selected yet</p>
+      </div>
+
+      <div class="preview">
+        <p class="preview-label">Uploaded photo preview</p>
+        <img id="previewImg" alt="Uploaded preview" hidden>
+      </div>
+
+      <button id="download" class="download" type="button" disabled>Download Flyer</button>
+      <p id="status" class="status">Upload an image to continue.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
